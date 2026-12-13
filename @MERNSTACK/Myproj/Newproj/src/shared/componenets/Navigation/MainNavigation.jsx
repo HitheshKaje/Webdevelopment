@@ -21,16 +21,13 @@ const MainNavigation = () => {
 
   return (
     <>
-    {isDrawerOpen &&(
-      <Backdrop onClick={closeDrawer} />
-    )}
-    {isDrawerOpen &&(
+      {isDrawerOpen && <Backdrop onClick={closeDrawer} />}
       <SideDrawer show={isDrawerOpen} onClick={closeDrawer}>
         <nav className='main-navigation__drawer-nav'>
-            <NavLink />
+          <NavLink />
         </nav>
-        </SideDrawer>
-   )}  <MainHeader>
+      </SideDrawer>
+      <MainHeader>
         <button className='main-navigation__menu-btn' onClick={openDrawer}>
             <span />
             <span />

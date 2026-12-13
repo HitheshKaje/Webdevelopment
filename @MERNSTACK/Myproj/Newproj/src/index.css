@@ -26,7 +26,8 @@ body {
 
 main {
   display: block;
-  min-height: calc(100vh - 4rem);
+  min-height: 100vh;
+  padding: 5.5rem 1rem 2rem;
   background: #111;
 }
 

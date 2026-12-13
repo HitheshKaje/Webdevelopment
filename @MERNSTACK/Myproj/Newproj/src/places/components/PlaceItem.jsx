@@ -8,7 +8,7 @@ const PlaceItem = (props) => {
         <div className='place-item__image'>
       <img src={props.image} alt={props.title} />
       </div>
-      <div className='place-item__content'>
+      <div className='place-item__info'>
         <h3>{props.title}</h3>
         <p>{props.description}</p>
         <p>Created by: {props.creatorId}</p>

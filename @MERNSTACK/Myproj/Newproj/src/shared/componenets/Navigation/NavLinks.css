@@ -5,7 +5,7 @@
 
     display: flex;
     align-items: center;
-    gap: 1.5rem;
+    gap: 1.25rem;
 }
 
 .nav-links li {
@@ -15,10 +15,17 @@
 .nav-links a {
     color: white;
     text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding: 0.45rem 0.75rem;
+    border-radius: 6px;
+    transition: background-color 0.2s, color 0.2s;
 }
 
 .nav-links a:hover,
-.nav-links a:active {
+.nav-links a:active,
+.nav-links a.active {
+    background: rgba(255, 255, 255, 0.18);
     color: #ffd900;
 }
 
@@ -28,12 +35,22 @@
 
     .nav-links {
         flex-direction: column;
-        align-items: flex-start;
-        gap: 1rem;
+        align-items: stretch;
+        gap: 0.5rem;
+        width: 100%;
     }
 
     .nav-links a {
-        color: #333;
-        font-size: 1.2rem;
+        color: #222;
+        font-size: 1.1rem;
+        display: block;
+        padding: 0.75rem 1rem;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:active,
+    .nav-links a.active {
+        background: #ffe8e8;
+        color: #c62828;
     }
 }
