@@ -1,9 +1,9 @@
-import React from 'react'
 import './Card1.css'
 
-const Card1 = () => {
+const Card1 = (props) => {
   return (
-    <div className="card1">
+    <div className={`card1 ${props.className || ''}`}>
+      {props.children}
     </div>
   )
 }

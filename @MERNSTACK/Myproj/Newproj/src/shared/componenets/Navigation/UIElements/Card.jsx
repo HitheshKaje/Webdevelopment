@@ -1,4 +1,3 @@
-import React from 'react'
 //creatin a card component to be used in the main header component
 const Card = (props) => {
   return (

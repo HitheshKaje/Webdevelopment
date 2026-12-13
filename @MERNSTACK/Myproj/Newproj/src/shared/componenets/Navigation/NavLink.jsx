@@ -1,8 +1,7 @@
-import React from 'react'
 import './NavLinks.css'
 import { Link } from 'react-router-dom'
 
-const NavLink = (props) => {
+const NavLink = () => {
   return (
     <ul className="nav-links">
       <li>

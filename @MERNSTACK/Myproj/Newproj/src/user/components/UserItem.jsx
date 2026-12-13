@@ -6,7 +6,7 @@ const UserItem = ({ id, image, name, placeCount }) => {
       <div className="user-item__content">
 
         <img
-          src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=400&q=80"
+          src={image}
           alt={name}
           className="user-item__image"
         />

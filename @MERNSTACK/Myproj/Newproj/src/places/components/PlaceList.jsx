@@ -1,5 +1,4 @@
 
-import React from 'react'
 import './PlaceList.css'
 import Card from '../../shared/componenets/Card/Card1';
 import PlaceItem from './PlaceItem'

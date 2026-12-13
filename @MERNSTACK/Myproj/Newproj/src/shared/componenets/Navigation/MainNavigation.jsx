@@ -1,4 +1,4 @@
-import React,{useState} from 'react'
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
 
 import MainHeader from './MainHeader'
@@ -8,7 +8,7 @@ import SideDrawer from './SideDrawer'
 import './MainNavigation.css'
 import Backdrop from './UIElements/Backdrop'
 
-const MainNavigation = (props) => {
+const MainNavigation = () => {
   const [isDrawerOpen, setIsDrawerOpen] = useState(false)
   const openDrawer = () => {
     setIsDrawerOpen(true)
@@ -31,7 +31,7 @@ const MainNavigation = (props) => {
         </nav>
         </SideDrawer>
    )}  <MainHeader>
-        <button className='main-navigation__menu-btn' onClick={() => setIsDrawerOpen(true)}>
+        <button className='main-navigation__menu-btn' onClick={openDrawer}>
             <span />
             <span />
             <span />

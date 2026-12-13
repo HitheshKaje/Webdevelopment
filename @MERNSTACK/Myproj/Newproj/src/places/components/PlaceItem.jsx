@@ -1,6 +1,6 @@
-import React from 'react'
 import './PlaceItem.css'
 import Card from '../../shared/componenets/Card/Card1';
+import Button from '../../shared/componenets/FormElements/Button';
 const PlaceItem = (props) => {
   return (
     <li className='place-item'>
@@ -15,9 +15,9 @@ const PlaceItem = (props) => {
       </div>
       <div className='place-item__actions'>
 
-        <button>View On map</button>
-        <button>Edit</button>
-        <button>Delete</button>
+        <Button inverse>View On map</Button>
+        <Button to={`/places/${props.id}`}>Edit</Button>
+        <Button danger>Delete</Button>
       </div>
       </Card>
     </li>

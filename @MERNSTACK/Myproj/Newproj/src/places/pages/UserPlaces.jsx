@@ -1,4 +1,4 @@
-import React from 'react'
+import { useParams } from 'react-router-dom'
 import PlaceList from '../components/PlaceList'
 const Dummy_places = [
   {
@@ -30,8 +30,12 @@ const Dummy_places = [
 
 
 const UserPlaces = () => {
+  const { userId } = useParams()
+
+  const userPlaces = Dummy_places.filter(place => place.creator === userId)
+
   return (
-    <PlaceList items={Dummy_places} />
+    <PlaceList items={userPlaces} />
   )
 }
 
