@@ -27,6 +27,7 @@ const PlaceList = (props) => {
           image={place.imageUrl}
           title={place.title}
           description={place.description}
+          address={place.address}
           creatorId={place.creator}
           coordinate={place.location}
         />
